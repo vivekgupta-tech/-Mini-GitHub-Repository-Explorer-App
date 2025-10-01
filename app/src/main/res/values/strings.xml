@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Comzent Git HUb Repo</string>
+    <string name="repository_details">Repository Details</string>
+    <string name="search_repositories">Search repositories…</string>
+    <string name="owner_avatar">Owner avatar</string>
+    <string name="open_in_github">Open in GitHub</string>
+    <string name="profile">Profile</string>
+    >
+</resources>
