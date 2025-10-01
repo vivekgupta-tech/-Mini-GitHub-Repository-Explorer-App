@@ -31,7 +31,3 @@ The app handles *loading, success, and error states* efficiently using LiveData.
 - LiveData & ViewModel → MVVM pattern  
 - Kotlin Coroutines → Background threads  
 
-
-1. *Clone the repo*
-```bash
-git clone <repo-url>
